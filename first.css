@@ -1,24 +1,54 @@
 body {
-    background-color: #ffff;
-    font-family: Times New Roman, serif;
+    margin: 0;
+    background-color: #ffffff;
+    font-family: Georgia, serif;
 }
 
-h1 {
-    color: #001e45;
-    text-align: center;
-    text-shadow: 1px 1px #78c5d6;
-    margin-top: 50px;
+.banner {
+    position: relative;
+    width: 100%;
+    height: 420px;
 }
 
-h2 {
-    color: #003366;
-    margin-top: 30px;
-    text-shadow: 1px 1px #78c5d6;
+.banner img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.banner-judul {
+    position: absolute;
+    left: 10px;
+    bottom: 3px;
+    color:#ffffff;
+    z-index: 2;
+}
+
+.banner-judul h1 {
+    font-family: 'Times New Roman', Times, serif, serif;
+    font-size: 30px;
+    font-weight: normal;
+    text-shadow: 2px 2px #000000;   
+    line-height: 1.2;
+    margin-bottom: 5px;
+    color: #d8d8d8;
+}
+
+.banner-judul p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    opacity: 0.9;
+    color: #d8d8d8;
+    text-shadow: 2px 1px #000000;
 }
 
 p {
-    color: #333333;
-    line-height: 1.6;
+    color: #5a5a5a;
+    line-height: 0;
     margin: 20px 0;
 }
 
@@ -28,13 +58,21 @@ p {
     padding: 20px;
 }
 
+.container h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #256567;
+    text-shadow: 2px 1px #d0d0d0;
+}
+
 .card {
-    background-color: #f9f9f9;
-    border: 1px solid #ddd;
+    background-color: #f6f6f6;
+    border: 1px solid #dddddd;
     border-radius: 3px;
     padding: 10px;
     margin-top: 10px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba(8, 158, 172, 0.1);
 }
 
 img {
